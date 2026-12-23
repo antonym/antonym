@@ -8,10 +8,10 @@ hacking on hardware, software, and helping others learn about technology.
 
 #### 👷 Check out what I'm currently working on
 
-- [netbootxyz/pciids](https://github.com/netbootxyz/pciids) - pciids for iPXE usage (2 days ago)
-- [netbootxyz/docker-netbootxyz](https://github.com/netbootxyz/docker-netbootxyz) - netboot.xyz docker container (1 week ago)
+- [netbootxyz/pciids](https://github.com/netbootxyz/pciids) - pciids for iPXE usage (3 days ago)
+- [netbootxyz/docker-netbootxyz](https://github.com/netbootxyz/docker-netbootxyz) - netboot.xyz docker container (2 weeks ago)
 - [netbootxyz/netboot.xyz](https://github.com/netbootxyz/netboot.xyz) - Your favorite operating systems in one place.  A network-based bootable operating system installer based on iPXE. (2 weeks ago)
-- [netbootxyz/docker-builder](https://github.com/netbootxyz/docker-builder) - Docker container for optimizing netboot.xyz builds (4 weeks ago)
+- [netbootxyz/docker-builder](https://github.com/netbootxyz/docker-builder) - Docker container for optimizing netboot.xyz builds (1 month ago)
 - [netbootxyz/ubuntu-spins](https://github.com/netbootxyz/ubuntu-spins) - Ubuntu Spins - mini-iso expanded (2 months ago)
 
 #### 🌱 My latest projects
@@ -24,15 +24,15 @@ hacking on hardware, software, and helping others learn about technology.
 
 #### 🔨 Latest Pull Requests I published
 
-- [lspci: stop when pciids.ipxe fails signature verification](https://github.com/netbootxyz/netboot.xyz/pull/1853) on [netbootxyz/netboot.xyz](https://github.com/netbootxyz/netboot.xyz) (3 weeks ago)
-- [ubuntu: keep pinned kernels bootable when Ubuntu moves the ISO](https://github.com/netbootxyz/netboot.xyz/pull/1852) on [netbootxyz/netboot.xyz](https://github.com/netbootxyz/netboot.xyz) (3 weeks ago)
+- [lspci: stop when pciids.ipxe fails signature verification](https://github.com/netbootxyz/netboot.xyz/pull/1853) on [netbootxyz/netboot.xyz](https://github.com/netbootxyz/netboot.xyz) (4 weeks ago)
+- [ubuntu: keep pinned kernels bootable when Ubuntu moves the ISO](https://github.com/netbootxyz/netboot.xyz/pull/1852) on [netbootxyz/netboot.xyz](https://github.com/netbootxyz/netboot.xyz) (4 weeks ago)
 - [Restrict GITHUB_TOKEN to read-only in pull-requests workflow](https://github.com/netbootxyz/netboot.xyz/pull/1841) on [netbootxyz/netboot.xyz](https://github.com/netbootxyz/netboot.xyz) (2 months ago)
 - [Add Ubuntu 26.10, refresh point releases, remove dead code](https://github.com/netbootxyz/ubuntu-spins/pull/32) on [netbootxyz/ubuntu-spins](https://github.com/netbootxyz/ubuntu-spins) (2 months ago)
 - [Show ShredOS version matching the detected architecture](https://github.com/netbootxyz/netboot.xyz/pull/1832) on [netbootxyz/netboot.xyz](https://github.com/netbootxyz/netboot.xyz) (3 months ago)
 
 #### ⭐ Recent stars
 
-- [zurfyx/minitart](https://github.com/zurfyx/minitart) - A very small manager for GitHub Actions runners on your own Mac mini: every job in a fresh Tart VM that reaches the internet and nothing of yours, deleted when it ends. (3 days ago)
+- [zurfyx/minitart](https://github.com/zurfyx/minitart) - A very small manager for GitHub Actions runners on your own Mac mini: every job in a fresh Tart VM that reaches the internet and nothing of yours, deleted when it ends. (4 days ago)
 - [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken) - Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects. (1 week ago)
 - [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) - A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI. (2 weeks ago)
 - [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot) - Open-source Grok Bot alternative with a virtual machine that bots can use (1 month ago)
