@@ -8,11 +8,11 @@ hacking on hardware, software, and helping others learn about technology.
 
 #### 👷 Check out what I'm currently working on
 
-- [netbootxyz/netboot.xyz](https://github.com/netbootxyz/netboot.xyz) - Your favorite operating systems in one place.  A network-based bootable operating system installer based on iPXE. (1 day ago)
-- [netbootxyz/build-pipelines](https://github.com/netbootxyz/build-pipelines) - Contains the centralized logic for assembling custom assets for consumption from Github (1 day ago)
-- [netbootxyz/netboot.xyz-docs](https://github.com/netbootxyz/netboot.xyz-docs) - netboot.xyz documentation repository (2 days ago)
-- [netbootxyz/pipeline-status](https://github.com/netbootxyz/pipeline-status) - netboot.xyz Pipeline Status Generator (2 days ago)
-- [netbootxyz/docker-netbootxyz](https://github.com/netbootxyz/docker-netbootxyz) - netboot.xyz docker container (2 days ago)
+- [netbootxyz/pciids](https://github.com/netbootxyz/pciids) - pciids for iPXE usage (1 day ago)
+- [netbootxyz/netboot.xyz](https://github.com/netbootxyz/netboot.xyz) - Your favorite operating systems in one place.  A network-based bootable operating system installer based on iPXE. (2 days ago)
+- [netbootxyz/build-pipelines](https://github.com/netbootxyz/build-pipelines) - Contains the centralized logic for assembling custom assets for consumption from Github (2 days ago)
+- [netbootxyz/netboot.xyz-docs](https://github.com/netbootxyz/netboot.xyz-docs) - netboot.xyz documentation repository (3 days ago)
+- [netbootxyz/docker-netbootxyz](https://github.com/netbootxyz/docker-netbootxyz) - netboot.xyz docker container (3 days ago)
 
 #### 🌱 My latest projects
 
@@ -24,10 +24,10 @@ hacking on hardware, software, and helping others learn about technology.
 
 #### 🔨 Latest Pull Requests I published
 
-- [Retry pushes to development when another build gets there first](https://github.com/netbootxyz/build-pipelines/pull/6) on [netbootxyz/build-pipelines](https://github.com/netbootxyz/build-pipelines) (1 day ago)
-- [Raise the initramfs size limit for Proxmox installers](https://github.com/netbootxyz/netboot.xyz/pull/1864) on [netbootxyz/netboot.xyz](https://github.com/netbootxyz/netboot.xyz) (1 day ago)
-- [Fix ansible-lint 26.11.1 failures](https://github.com/netbootxyz/netboot.xyz/pull/1863) on [netbootxyz/netboot.xyz](https://github.com/netbootxyz/netboot.xyz) (2 days ago)
-- [Fix ESLint and Prettier checks](https://github.com/netbootxyz/netboot.xyz-docs/pull/208) on [netbootxyz/netboot.xyz-docs](https://github.com/netbootxyz/netboot.xyz-docs) (2 days ago)
+- [Retry pushes to development when another build gets there first](https://github.com/netbootxyz/build-pipelines/pull/6) on [netbootxyz/build-pipelines](https://github.com/netbootxyz/build-pipelines) (2 days ago)
+- [Raise the initramfs size limit for Proxmox installers](https://github.com/netbootxyz/netboot.xyz/pull/1864) on [netbootxyz/netboot.xyz](https://github.com/netbootxyz/netboot.xyz) (2 days ago)
+- [Fix ansible-lint 26.11.1 failures](https://github.com/netbootxyz/netboot.xyz/pull/1863) on [netbootxyz/netboot.xyz](https://github.com/netbootxyz/netboot.xyz) (3 days ago)
+- [Fix ESLint and Prettier checks](https://github.com/netbootxyz/netboot.xyz-docs/pull/208) on [netbootxyz/netboot.xyz-docs](https://github.com/netbootxyz/netboot.xyz-docs) (3 days ago)
 - [lspci: stop when pciids.ipxe fails signature verification](https://github.com/netbootxyz/netboot.xyz/pull/1853) on [netbootxyz/netboot.xyz](https://github.com/netbootxyz/netboot.xyz) (1 month ago)
 
 #### ⭐ Recent stars
@@ -42,7 +42,7 @@ hacking on hardware, software, and helping others learn about technology.
 
 - [Introducing Phosphor: A Music Visualizer for macOS](https://littleknife.dev/blog/2026/04/29/introducing-phosphor/) (8 months ago)
 - [A Proven Dual-Mac Dock Setup with One-Button Switching](https://littleknife.dev/blog/2026/04/28/dual-mac-docking-station-setup/) (8 months ago)
-- [Infrastructure Knowledge, Packaged for AI Agents](https://littleknife.dev/blog/2026/04/02/your-ai-agent-can-write-react-but-cant-deploy-kubernetes/) (8 months ago)
+- [Infrastructure Knowledge, Packaged for AI Agents](https://littleknife.dev/blog/2026/04/02/your-ai-agent-can-write-react-but-cant-deploy-kubernetes/) (9 months ago)
 - [Bootable Containers with bootc-rocky](https://littleknife.dev/blog/2026/03/26/bootable-containers-with-bootc-rocky/) (9 months ago)
 - [PXE Booting on the Steam Deck](https://littleknife.dev/blog/2022/08/02/pxe-booting-on-the-steam-deck/) (4 years ago)
 
